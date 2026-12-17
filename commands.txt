@@ -1,0 +1,73 @@
+# ============================================================
+# FoodiesLand Mobile Frontend (React Native + Expo) - Commands
+# Folder: c:\Foodies\mobile_frontend
+# ============================================================
+
+# 1. INSTALL DEPENDENCIES
+# -----------------------
+cd c:\Foodies\mobile_frontend
+npm.cmd install
+# (Or on macOS / Linux / Git Bash: npm install)
+
+
+# 2. START EXPO DEV SERVER (Scan QR with Expo Go app)
+# ---------------------------------------------------
+cd c:\Foodies\mobile_frontend
+npx.cmd expo start
+
+
+# 3. START WITH CLEARED CACHE (Use if changes don't appear)
+# ---------------------------------------------------------
+cd c:\Foodies\mobile_frontend
+npx.cmd expo start --clear
+
+
+# 4. START TUNNEL MODE (Use on strict Wi-Fi / mobile hotspot)
+# -----------------------------------------------------------
+cd c:\Foodies\mobile_frontend
+npx.cmd expo start --tunnel
+
+
+# 5. RUN ON ANDROID EMULATOR / USB CONNECTED PHONE
+# ------------------------------------------------
+cd c:\Foodies\mobile_frontend
+npm.cmd run android
+# Or directly:
+npx.cmd expo start --android
+
+
+# 6. RUN ON iOS SIMULATOR (macOS with Xcode only)
+# -----------------------------------------------
+cd c:\Foodies\mobile_frontend
+npx expo start --ios
+
+
+# 7. RUN MOBILE UI PREVIEW IN WEB BROWSER
+# ---------------------------------------
+cd c:\Foodies\mobile_frontend
+npm.cmd run web
+# Or directly:
+npx.cmd expo start --web
+
+
+# 8. RUN TYPESCRIPT TYPE CHECK
+# ----------------------------
+cd c:\Foodies\mobile_frontend
+npx.cmd tsc --noEmit
+
+
+# 9. CHECK EXPO PROJECT DOCTOR / PACKAGE HEALTH
+# ---------------------------------------------
+cd c:\Foodies\mobile_frontend
+npx.cmd expo-doctor
+
+
+# ============================================================
+# DEMO CREDENTIALS FOR ALL ROLE OPERATIONS INSIDE THE APP
+# ============================================================
+# Consumer     : xyz@gmail.com          / 12345  (Select "Consumer")
+# Stall Owner  : xyz@gmail.com          / 12345  (Select "Stall Owner")
+# Food Blogger : xyz@gmail.com          / 12345  (Select "Food Blogger")
+# Admin        : admin@foodiesland.in   / 12345
+#
+# Full guide is also available in: mobile_frontend\README.md

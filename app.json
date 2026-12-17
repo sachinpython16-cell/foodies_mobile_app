@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Foodies Land",
+    "slug": "foodies-land",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#F6FAF7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.foodiesland.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#16A34A"
+      },
+      "package": "in.foodiesland.mobile"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
